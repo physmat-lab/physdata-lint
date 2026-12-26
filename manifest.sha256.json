@@ -1,0 +1,11 @@
+{
+  "schema": "PHYSMAT_OPEN_CORE_MANIFEST_V1",
+  "id": "physdata_lint_wasm",
+  "pkg_name": "physdata-lint",
+  "ocean_mode": "BLUE_OCEAN_UNBORN",
+  "wasm_file": "physdata_lint_wasm.wasm",
+  "wasm_bytes": 2103,
+  "wasm_sha256": "73e1b1ae0b63a42f091649d56733ba90d3594eb4e8ca5dbf668224c3992c2e84",
+  "sterile_leaks": 0,
+  "built_at_utc": "2026-12-26T13:35:29Z"
+}
