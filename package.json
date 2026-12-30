@@ -1,37 +1,48 @@
 {
   "name": "@physmat/physdata-lint",
   "version": "1.0.0",
-  "description": "First 2 KB zero-dependency conservation linter for Embodied AI & World-Model synthetic datasets: catches Stokes passivity breaches, impossible 8-14 um Planck LWIR radiances, Beer-Lambert errors & >1.0 albedo.",
+  "description": "Zero-import Stokes, 8-14um Planck LWIR, Beer-Lambert & Albedo conservation auditor.",
   "type": "module",
   "license": "MIT",
+  "author": "PhysMat Lab <hello@physmatlab.com>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "main": "./index.mjs",
   "exports": {
     ".": "./index.mjs"
-  },
-  "bin": {
-    "pkg": "./cli.mjs"
   },
   "files": [
     "index.mjs",
     "cli.mjs",
     "physdata_lint_wasm.wasm",
-    "LICENSE",
+    "manifest.sha256.json",
     "README.md",
-    "manifest.sha256.json"
+    "LICENSE"
   ],
+  "bin": {
+    "physdata-lint": "./cli.mjs"
+  },
   "scripts": {
     "test": "node test.mjs"
   },
+  "keywords": [
+    "wasm",
+    "wasm32",
+    "zero-import",
+    "physmat",
+    "physdata",
+    "lint"
+  ],
   "homepage": "https://physmatlab.com/tools.html",
   "repository": {
     "type": "git",
     "url": "https://github.com/physmat-lab/physdata-lint.git"
   },
-  "keywords": [
-    "wasm",
-    "webassembly",
-    "zero-dependencies",
-    "physmat",
-    "physical-ai-audit"
-  ]
+  "bugs": {
+    "url": "https://github.com/physmat-lab/physdata-lint/issues"
+  }
 }
